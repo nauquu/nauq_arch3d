@@ -4,6 +4,24 @@ All user-facing updates and release notes for NAUQ Arch3D are documented here.
 
 ---
 
+## [1.10.0] - 2026-11-30
+
+### New Features
+- **New 3D Door & Window Generator**: Generates sharper doors and windows (swing, 2-track sliding, awning, arched, and fixed glass) at any size without distorting frame profiles.
+- **Auto Door Placement Improvements**: Prioritizes sliding doors on wide openings and supports batch door creation from selected walls.
+- **Walls-Only Build Option**: Added a checkbox in the 3D Build dialog to build walls and openings without generating 3D doors, plus integrated CAD layer/block settings in the same window.
+- **Mirror & Glass Reflection Tool**: Added a tool to apply realistic reflections onto mirror or glass faces with adjustable opacity (1-100%).
+- **Modular Staircase Steps**: Separated stair steps into reusable components so you can change step materials across the whole stair at once.
+- **2K QHD Viewport Snapshot**: Simplified the 3D Snapshot tool to capture directly at 2K resolution to your clipboard.
+- **Updated Toolbar Icons & Info Dialog**: Refreshed the toolbar icon set and replaced the Settings icon with a cleaner Info & Update window.
+
+### Improvements & Bug Fixes
+- Improved DWG import, wall/opening detection accuracy, and exterior door orientation.
+- Improved Resize Tool synchronization with surrounding walls.
+- General performance optimizations and stability fixes.
+
+---
+
 ## [1.9.16] - 2026-09-28
 
 ### Performance & Usability
