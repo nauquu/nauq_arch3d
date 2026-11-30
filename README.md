@@ -45,27 +45,34 @@ Theo thứ tự từ trái sang phải trên thanh công cụ:
 
 <table width="100%">
 <tr>
-<td width="50%" align="center" valign="top">
-<video src="https://github.com/user-attachments/assets/a72f9d73-3954-4630-bb92-10628856807d" controls autoplay loop muted playsinline width="100%"></video>
+<td colspan="2" align="center" valign="top">
+<img src="assets/01_cad_to_3d_build.gif" width="100%" alt="1. Dựng 3D từ bản vẽ CAD">
 <br>
-<b>1. Dựng tường 3D tự động từ bản vẽ CAD</b>
-</td>
-<td width="50%" align="center" valign="top">
-<video src="https://github.com/user-attachments/assets/30a86f11-9fdc-4c20-9156-6186e2c1d4d2" controls autoplay loop muted playsinline width="100%"></video>
-<br>
-<b>2. Nhận diện và khoét lỗ cửa chuẩn cao độ</b>
+<b>1. Dựng 3D tự động từ bản vẽ CAD</b>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
-<video src="https://github.com/user-attachments/assets/e4a41961-97a9-4c3e-9441-2c3b120ef179" controls autoplay loop muted playsinline width="100%"></video>
+<img src="assets/02_wallfill.gif" width="100%" alt="2. Tạo Lanh-tô &amp; Bậu cửa">
 <br>
-<b>3. Đặt cửa nhôm kính &amp; Thay đổi kích thước</b>
+<b>2. Tạo Lanh-tô &amp; Bậu cửa</b>
 </td>
 <td width="50%" align="center" valign="top">
-<video src="https://github.com/user-attachments/assets/bbe1432b-d28b-4d83-add1-34ca7c464d53" controls autoplay loop muted playsinline width="100%"></video>
+<img src="assets/03_opening_door.gif" width="100%" alt="3. Thêm Cửa đi / Cửa sổ">
 <br>
-<b>4. Tạo cầu thang 3D tự động chia bậc</b>
+<b>3. Thêm Cửa đi / Cửa sổ tự động</b>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<img src="assets/04_hide_overlap.gif" width="100%" alt="4. Ẩn nét trùng giữa các khối tường">
+<br>
+<b>4. Ẩn Nét Trùng giữa các khối tường</b>
+</td>
+<td width="50%" align="center" valign="top">
+<img src="assets/05_mirror_reflection.gif" width="100%" alt="5. Phản chiếu Gương &amp; Kính">
+<br>
+<b>5. Phản chiếu Gương &amp; Kính</b>
 </td>
 </tr>
 </table>

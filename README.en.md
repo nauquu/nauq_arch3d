@@ -45,27 +45,34 @@ Listed from left to right on the toolbar:
 
 <table width="100%">
 <tr>
-<td width="50%" align="center" valign="top">
-<video src="https://github.com/user-attachments/assets/a72f9d73-3954-4630-bb92-10628856807d" controls autoplay loop muted playsinline width="100%"></video>
+<td colspan="2" align="center" valign="top">
+<img src="assets/01_cad_to_3d_build.gif" width="100%" alt="1. Automated 3D Build from CAD">
 <br>
-<b>1. Automated 3D Wall Generation from CAD</b>
-</td>
-<td width="50%" align="center" valign="top">
-<video src="https://github.com/user-attachments/assets/30a86f11-9fdc-4c20-9156-6186e2c1d4d2" controls autoplay loop muted playsinline width="100%"></video>
-<br>
-<b>2. Door &amp; Window Opening Detection</b>
+<b>1. Automated 3D Build from CAD</b>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
-<video src="https://github.com/user-attachments/assets/e4a41961-97a9-4c3e-9441-2c3b120ef179" controls autoplay loop muted playsinline width="100%"></video>
+<img src="assets/02_wallfill.gif" width="100%" alt="2. Lintel &amp; Sill Fill">
 <br>
-<b>3. Smart Aluminum Doors &amp; Resizing</b>
+<b>2. Lintel &amp; Sill Fill</b>
 </td>
 <td width="50%" align="center" valign="top">
-<video src="https://github.com/user-attachments/assets/bbe1432b-d28b-4d83-add1-34ca7c464d53" controls autoplay loop muted playsinline width="100%"></video>
+<img src="assets/03_opening_door.gif" width="100%" alt="3. Insert Doors &amp; Windows">
 <br>
-<b>4. 3D Staircase Builder</b>
+<b>3. Insert Doors &amp; Windows</b>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<img src="assets/04_hide_overlap.gif" width="100%" alt="4. Hide Overlapping Lines">
+<br>
+<b>4. Hide Overlapping Lines</b>
+</td>
+<td width="50%" align="center" valign="top">
+<img src="assets/05_mirror_reflection.gif" width="100%" alt="5. Mirror &amp; Glass Reflection">
+<br>
+<b>5. Mirror &amp; Glass Reflection</b>
 </td>
 </tr>
 </table>
