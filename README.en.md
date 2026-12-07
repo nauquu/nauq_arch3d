@@ -2,12 +2,12 @@
 
 Convert 2D CAD floor plans (DWG) into clean 3D architectural models directly inside SketchUp.
 
-[![Version](https://img.shields.io/badge/Version-v1.10.0-2563eb?style=flat-square)](https://github.com/nauquu/nauq_arch3d/releases/latest)
+[![Version](https://img.shields.io/badge/Version-v1.11.0-2563eb?style=flat-square)](https://github.com/nauquu/nauq_arch3d/releases/latest)
 [![SketchUp](https://img.shields.io/badge/SketchUp-2017--2026-0f766e?style=flat-square)](https://github.com/nauquu/nauq_arch3d/releases/latest)
 [![Trimble](https://img.shields.io/badge/Trimble-Signed-d97706?style=flat-square)](https://github.com/nauquu/nauq_arch3d/releases/latest)
 [![Platform](https://img.shields.io/badge/Windows-64--bit-334155?style=flat-square)](https://github.com/nauquu/nauq_arch3d/releases/latest)
 
-[Download Latest (.rbz)](https://github.com/nauquu/nauq_arch3d/releases/latest/download/nauq_arch3d_1.10.0.rbz) · [Changelog](CHANGELOG.md) · [Report Issue](https://github.com/nauquu/nauq_arch3d/issues) · [Tiếng Việt](README.md)
+[Download Latest (.rbz)](https://github.com/nauquu/nauq_arch3d/releases/latest/download/nauq_arch3d_v1.11.0.rbz) · [Changelog](CHANGELOG.md) · [Report Issue](https://github.com/nauquu/nauq_arch3d/issues) · [Tiếng Việt](README.md)
 
 ![NAUQ Arch3D Toolbar](assets/toolbar.png)
 
@@ -15,9 +15,9 @@ Convert 2D CAD floor plans (DWG) into clean 3D architectural models directly ins
 
 ## Quick Start
 
-1. Download the latest package: **[nauq_arch3d_1.10.0.rbz](https://github.com/nauquu/nauq_arch3d/releases/latest/download/nauq_arch3d_1.10.0.rbz)**
+1. Download the latest package: **[nauq_arch3d_v1.11.0.rbz](https://github.com/nauquu/nauq_arch3d/releases/latest/download/nauq_arch3d_v1.11.0.rbz)**
 2. Open SketchUp and go to **Extensions > Extension Manager**.
-3. Click **Install Extension** and select the downloaded `nauq_arch3d_1.10.0.rbz` file.
+3. Click **Install Extension** and select the downloaded `nauq_arch3d_v1.11.0.rbz` file.
 
 > **In-App Updates:** Starting from `v1.10.0`, click the **Info (i)** button on the toolbar to check for updates and install new versions directly inside SketchUp.
 
@@ -38,6 +38,8 @@ Listed from left to right on the toolbar:
 | 7 | **3D Stair Builder** | Create straight, L-shaped, and U-shaped stairs (flat or winder landings) with reusable step components for fast material edits. |
 | 8 | **2K Viewport Snapshot** | Frame your scene by aspect ratio and copy crisp 2K QHD images straight to the Windows clipboard. |
 | 9 | **Mirror & Glass Reflection** | Capture realistic reflections onto any mirror or glass face with adjustable opacity (1–100%). |
+| 10 | **Stone Ledge Tool** | Sample any stone material and extrude polygon-offset ledges, copings, and sills in one click. |
+| 11 | **FPS Walkthrough** | Interactive first-person walk/fly navigation (`W/A/S/D`) with floor & stair following and quick Scene capture. |
 
 ---
 
@@ -73,6 +75,30 @@ Listed from left to right on the toolbar:
 <img src="assets/05_mirror_reflection.gif" width="100%" alt="5. Mirror &amp; Glass Reflection">
 <br>
 <b>5. Mirror &amp; Glass Reflection</b>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<img src="assets/06_fps_walkthrough.gif" width="100%" alt="6. Interactive FPS Walkthrough">
+<br>
+<b>6. Interactive FPS Walkthrough</b>
+</td>
+<td width="50%" align="center" valign="top">
+<img src="assets/07_stone_ledge.gif" width="100%" alt="7. Stone Ledge &amp; Coping Tool">
+<br>
+<b>7. Stone Ledge &amp; Coping Tool</b>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<img src="assets/08_resize_tool.gif" width="100%" alt="8. Parametric Door &amp; Window Resize">
+<br>
+<b>8. Parametric Door &amp; Window Resize</b>
+</td>
+<td width="50%" align="center" valign="top">
+<img src="assets/09_stair_builder.gif" width="100%" alt="9. 3D Concrete Stair Builder">
+<br>
+<b>9. 3D Concrete Stair Builder</b>
 </td>
 </tr>
 </table>

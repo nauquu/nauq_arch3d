@@ -4,6 +4,20 @@ All user-facing updates and release notes for NAUQ Arch3D are documented here.
 
 ---
 
+## [1.11.0] - 2026-12-07
+
+### New Features
+- **FPS Walkthrough**: Interactive first-person walk/fly navigation with floor & stair following and quick Scene capture.
+- **Stone Ledge Tool**: Eyedropper + 1-click stone ledge and coping extrusion.
+- **Borderless Minimalist UI & 3D Preview**: Compact floating panels with real-time 3D previews directly in the viewport.
+- **Bilingual Interface (`VI | EN`)**: Instant Vietnamese / English language switching.
+- **In-App Bug Reporter**: Submit bug reports directly inside SketchUp.
+
+### Improvements
+- **Faster Startup & Progress**: On-demand tool loading and non-blocking status-bar progress.
+
+---
+
 ## [1.10.0] - 2026-11-30
 
 ### New Features
